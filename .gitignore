@@ -1,0 +1,28 @@
+# Dependencies & Build Artifacts
+node_modules/
+dist/
+build/
+.vite/
+.turbo/
+*.tsbuildinfo
+
+# Wrangler / Cloudflare
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Testing & Reports
+playwright-report/
+test-results/
+coverage/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

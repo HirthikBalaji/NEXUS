@@ -1,0 +1,17 @@
+{
+  "name": "NEXUS",
+  "short_name": "NEXUS",
+  "description": "Calm, personal knowledge management workspace.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F7",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "/nexus-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

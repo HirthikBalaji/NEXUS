@@ -1,0 +1,10 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+allowBuilds:
+  "@prisma/client": set this to true or false
+  better-sqlite3: set this to true or false
+  esbuild: true
+  sharp: true
+  workerd: true
