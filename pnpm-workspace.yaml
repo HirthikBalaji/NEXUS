@@ -3,8 +3,8 @@ packages:
   - "packages/*"
 
 allowBuilds:
-  "@prisma/client": set this to true or false
-  better-sqlite3: set this to true or false
+  "@prisma/client": false
+  better-sqlite3: false
   esbuild: true
   sharp: true
   workerd: true
